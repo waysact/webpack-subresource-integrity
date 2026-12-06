@@ -6,7 +6,7 @@
   "license": "MIT",
   "private": true,
   "devDependencies": {
-    "glob": "^7.2.0",
+    "glob": "^14.0.6",
     "glob-promise": "^4.2.2",
     "istanbul-lib-coverage": "^3.2.0",
     "istanbul-lib-source-maps": "^4.0.1",
